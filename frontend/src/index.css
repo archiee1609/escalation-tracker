@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /*
+   * Dark is the default (this is a console-style internal tool staff use
+   * all day; dark-first reduces eye strain under office lighting). Values
+   * are RGB triples (no "rgb()" wrapper) so Tailwind's <alpha-value>
+   * substitution in tailwind.config.js can apply opacity variants like
+   * bg-console-900/50.
+   */
+  :root {
+    --console-950: 11 15 20;
+    --console-900: 17 24 35;
+    --console-800: 24 34 51;
+    --console-700: 35 48 70;
+    --console-600: 51 69 95;
+    --console-500: 76 98 128;
+    --console-400: 125 143 166;
+    --console-300: 170 183 198;
+    --console-100: 231 236 242;
+    --console-50: 245 248 251;
+  }
+
+  html.light {
+    --console-950: 245 248 251;
+    --console-900: 255 255 255;
+    --console-800: 237 241 245;
+    --console-700: 214 221 229;
+    --console-600: 188 197 209;
+    --console-500: 148 160 177;
+    --console-400: 110 124 143;
+    --console-300: 74 90 112;
+    --console-100: 30 41 59;
+    --console-50: 15 23 35;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  html.light {
+    color-scheme: light;
+  }
+
+  body {
+    @apply font-body;
+  }
+
+  /* Respect reduced-motion preferences across the app, not just on one component. */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}

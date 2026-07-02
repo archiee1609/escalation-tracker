@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "it_code": "ADMIN001",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Agent One",
+      "it_code": "AGENT001",
+      "role": "agent"
+    },
+    {
+      "id": 3,
+      "name": "Viewer User",
+      "it_code": "VIEW001",
+      "role": "viewer"
+    },
+    {
+      "id": 4,
+      "name": "Chandan",
+      "it_code": "IT001",
+      "role": "admin"
+    },
+    {
+      "id": 5,
+      "name": "Admin",
+      "it_code": "ADMIN123",
+      "role": "admin"
+    }
+  ],
+  "cases": []
+}
